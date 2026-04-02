@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Reaction ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at top left, #f7d9e3 0%, transparent 35%),
+        radial-gradient(circle at top right, #e4d8f5 0%, transparent 30%),
+        radial-gradient(circle at bottom left, #f3e2cb 0%, transparent 30%),
+        linear-gradient(135deg, #f7f1eb, #efe3d8);
+      color: #4e3d36;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .blur1, .blur3 {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    .blur1 {
+      width: 280px;
+      height: 280px;
+      background: #f2b6c7;
+      top: 5%;
+      left: 5%;
+    }
+
+    .blur3 {
+      width: 220px;
+      height: 220px;
+      background: #efd4a9;
+      top: 45%;
+      left: 45%;
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: auto;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 18px;
+    }
+
+    .card {
+      width: 100%;
+      border-radius: 34px;
+      padding: 40px 28px;
+      position: relative;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow: 0 20px 50px rgba(92, 69, 58, 0.12);
+      text-align: center;
+      animation: fadeUp 1s ease;
+    }
+
+    .main-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 7vw, 4.8rem);
+      color: #4b342d;
+      margin-bottom: 18px;
+    }
+
+    .note-text {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.05rem;
+      line-height: 2;
+      color: #7a6458;
+      margin-bottom: 30px;
+    }
+
+    .video-box {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .video-box video {
+      width: 100%;
+      border-radius: 28px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.1);
+      background: rgba(255,255,255,0.3);
+      min-height: 260px;
+    }
+
+    .upload-controls {
+      margin-top: 20px;
+    }
+
+    .record-label,
+    .admin-btn {
+      display: inline-block;
+      border: none;
+      outline: none;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin: 8px 6px;
+      font-family: inherit;
+      text-decoration: none;
+    }
+
+    .record-label {
+      background: linear-gradient(135deg, #d8a7b1, #c4a1d9);
+      color: white;
+      box-shadow: 0 10px 30px rgba(190, 142, 170, 0.25);
+    }
+
+    .admin-btn {
+      background: rgba(255,255,255,0.78);
+      color: #6e544a;
+      border: 1px solid rgba(255,255,255,0.85);
+    }
+
+    .record-label:hover,
+    .admin-btn:hover {
+      transform: translateY(-2px) scale(1.03);
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    .status-text {
+      margin-top: 14px;
+      font-size: 0.95rem;
+      color: #7a6458;
+    }
+
+    .ending-text {
+      max-width: 850px;
+      margin: 30px auto 0;
+      font-size: 1.05rem;
+      line-height: 2;
+      color: #7a6458;
+      text-align: left;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        padding: 28px 18px;
+      }
+
+      .note-text,
+      .ending-text,
+      .status-text {
+        font-size: 0.98rem;
+      }
+
+      .video-box video {
+        border-radius: 20px;
+        min-height: 220px;
+      }
+
+      .record-label,
+      .admin-btn {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="blur1"></div>
+  <div class="blur3"></div>
+
+  <main class="wrapper">
+    <section class="card">
+     
+      <h1 class="main-title">HAPPIEST BIRTHDAY MY LOVEEE...MY SAMIEE....MY SAMIKSHAA❤️❤️</h1>
+
+ 
+      </div>
+
+      <p class="ending-text">
+        I LOVEE YOUUU... <br>
+        And me humesha yehi wish krunga ki tumhare yehi saal nahi balki aanewala hurr ek saal bestt jaaye <br>
+        GOD BLESS YOU!! <br>
+        HAPPIEST BIRTHDAY MY LOVEE ❤️
+      </p>
+    </section>
+  </main>
+
+d
+    vi
+
+</body>
+</html>

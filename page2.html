@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at top left, #f7d9e3 0%, transparent 35%),
+        radial-gradient(circle at top right, #e4d8f5 0%, transparent 30%),
+        radial-gradient(circle at bottom left, #f3e2cb 0%, transparent 30%),
+        linear-gradient(135deg, #f7f1eb, #efe3d8);
+      color: #4e3d36;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .blur1, .blur2 {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    .blur1 {
+      width: 280px;
+      height: 280px;
+      background: #f2b6c7;
+      top: 5%;
+      left: 5%;
+    }
+
+    .blur2 {
+      width: 300px;
+      height: 300px;
+      background: #cbb8f4;
+      bottom: 10%;
+      right: 8%;
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: auto;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 18px;
+    }
+
+    .card {
+      width: 100%;
+      border-radius: 34px;
+      padding: 40px 28px 80px;
+      position: relative;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow: 0 20px 50px rgba(92, 69, 58, 0.12);
+      text-align: center;
+      animation: fadeUp 1s ease;
+    }
+
+    .mini-text {
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      color: #7a6458;
+      margin-bottom: 14px;
+    }
+
+    .title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 7vw, 4.8rem);
+      color: #4b342d;
+      margin-bottom: 28px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin-bottom: 35px;
+    }
+
+    .gallery img {
+      width: 19%;
+      aspect-ratio: 10 / 5;
+      object-fit: cover;
+      border-radius: 3px;
+      box-shadow: 0 14px 35px rgba(0,0,0,0.08);
+      transition: transform 0.35s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+     .gallery1 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 8px;
+      margin-bottom: 35px;
+    }
+
+    .gallery1 img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 13px;
+      box-shadow: 0 14px 35px rgba(0,0,0,0.08);
+      transition: transform 0.35s ease;
+    }
+
+    .gallery1 img:hover {
+      transform: scale(1.03);
+    }
+
+    .paragraph-box {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .head{
+      font-size: 1.25rem;
+      line-height: 2;
+      color: #523f35;
+      margin-bottom: 18px;
+      font-style: bold;
+      text-align: left;
+    }
+
+    .para1, .para2, .para3 {
+      font-size: 1.05rem;
+      line-height: 2;
+      color: #7a6458;
+      margin-bottom: 18px;
+      text-align: left;
+    }
+
+    .next-btn {
+      position: absolute;
+      right: 28px;
+      bottom: 24px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 2rem;
+      color: #5e463d;
+      background: rgba(255,255,255,0.68);
+      border: 1px solid rgba(255,255,255,0.85);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      transition: all 0.3s ease;
+    }
+
+    .next-btn:hover {
+      transform: translateX(4px) translateY(-2px) scale(1.05);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        padding: 28px 18px 80px;
+      }
+
+      .para1, .para2, .para3 {
+        font-size: 0.98rem;
+      }
+
+      .next-btn {
+        width: 52px;
+        height: 52px;
+        font-size: 1.8rem;
+        right: 18px;
+        bottom: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="blur1"></div>
+  <div class="blur2"></div>
+
+  <main class="wrapper">
+    <section class="card">
+    <!--  <p class="mini-text">A few moments I never want to forget</p>-->
+      <h1 class="title">The day we met....</h1>
+
+     
+
+<div class="paragraph-box">
+        <p class="head">
+         The day I saw you for the first time.... <br>
+         __________________________________________________________
+        </p>
+
+      <div class="paragraph-box">
+        <p class="para1">
+       It was 10 August 2024, when I got my eyes over you..., <br>
+       The moment when my whole life got freezed for a minute.. <br>
+       Pehli baar aisa hua tha life mein ki me kisi ladki ko dekha hu aur mujhe udhar hi wo bohot pasand aa gayi,<br>
+       Itni jyaada ki bass umbrella puchna tha aur me dekhke hi imagine krta reh gyaaa.... <br>
+       Ye jo pyaari si badi badi  do aankhein
+     <div class="gallery">
+        <img src="photos/pic1.jpg" alt="eyes">
+      </div>
+        </p>
+
+        <p class="para2">
+         Ye hi wo 2 nasheele sitaare jinhone mujhe gulaam aur tujhe meri joru banane ka spna dikha diya,
+         <br>
+        Firr aagya 21 august jab hum pehli baar mile aur tabse tum mujhe aur pasand aane lagi,<br>
+        Aur kyu naa aati, tum thi hi aisi, pyaari si pari, brown-brown baal, chamakte hue sitaare jaisi do aankehin,
+        sabse pyaare lipsss, Aurr wo slow tune waali aawazzzzz 😭😭😭 <br>
+        Isme, mein toh kyaa, duniyaa ke saare log thug jaayengee 😭... <br>
+
+          <div class="gallery1">
+        
+        <img src="photos/pic2.jpg" alt="Memory 2">
+        <img src="photos/pic3.jpg" alt="Memory 3">
+      </div>
+       
+      kaanp rha tha meinn inme😭😭, tab mujhe kya pata ki ekdinn yehii ladkii meri comfort zone hogii😌 <br>
+                  I just started falling for you since that dayy.. 😭😭😭
+        </p>
+    
+      </div>
+
+      <a href="page3.html" class="next-btn">→</a>
+    </section>
+  </main>
+
+</body>
+</html>

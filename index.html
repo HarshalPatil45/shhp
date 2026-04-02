@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Sammieeeeee ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at top left, #f7d9e3 0%, transparent 35%),
+        radial-gradient(circle at top right, #e4d8f5 0%, transparent 30%),
+        radial-gradient(circle at bottom left, #f3e2cb 0%, transparent 30%),
+        linear-gradient(135deg, #f7f1eb, #efe3d8);
+      color: #4e3d36;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .blur1, .blur2, .blur3 {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    .blur1 {
+      width: 280px;
+      height: 280px;
+      background: #f2b6c7;
+      top: 5%;
+      left: 5%;
+    }
+
+    .blur2 {
+      width: 300px;
+      height: 300px;
+      background: #cbb8f4;
+      bottom: 10%;
+      right: 8%;
+    }
+
+    .blur3 {
+      width: 220px;
+      height: 220px;
+      background: #efd4a9;
+      top: 45%;
+      left: 45%;
+    }
+
+    .main {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .content-box {
+      width: 100%;
+      max-width: 980px;
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeUp 1s ease;
+    }
+
+    .tagline {
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      color: #7a6458;
+      margin-bottom: 14px;
+    }
+
+    .main-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.7rem, 8vw, 5.5rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: #4b342d;
+      margin-bottom: 10px;
+    }
+
+    .sub-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.3rem, 3vw, 2.2rem);
+      color: #70574d;
+      margin-bottom: 25px;
+    }
+
+    .hero-text {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 1.55rem;
+      line-height: 1.9;
+      color: #7a6458;
+    }
+
+    .proposal-box {
+      margin: 45px auto 0;
+      max-width: 720px;
+      padding: 32px 22px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow: 0 20px 50px rgba(92, 69, 58, 0.12);
+    }
+
+    .ring-image {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .proposal-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: #513a32;
+      margin-bottom: 24px;
+    }
+
+    .button-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      min-height: 90px;
+      position: relative;
+    }
+
+    .yes-btn, .no-btn {
+      border: none;
+      outline: none;
+      padding: 14px 30px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.35s ease;
+      font-family: inherit;
+      min-width: 120px;
+    }
+
+    .yes-btn {
+      background: linear-gradient(135deg, #d8a7b1, #c4a1d9);
+      color: white;
+      box-shadow: 0 10px 30px rgba(190, 142, 170, 0.25);
+    }
+
+    .yes-btn:hover {
+      transform: translateY(-3px) scale(1.04);
+    }
+
+    .no-btn {
+      background: rgba(255,255,255,0.72);
+      color: #6e544a;
+      border: 1px solid rgba(255,255,255,0.8);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .content-box {
+        padding: 20px 10px;
+      }
+
+      .proposal-box {
+        padding: 28px 18px;
+      }
+
+      .button-row {
+        flex-direction: column;
+      }
+
+      .yes-btn, .no-btn {
+        width: 100%;
+        max-width: 240px;
+      }
+
+      .hero-text {
+        font-size: 0.98rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="blur1"></div>
+  <div class="blur2"></div>
+  <div class="blur3"></div>
+
+  <section class="main">
+    <div class="content-box">
+     <!-- <p class="tagline">A little surprise, made with all my heart</p>-->
+
+      <h1 class="main-heading">Happy Birthday Sammieeeee❤️</h1>
+
+     <!-- <h2 class="sub-heading">I love you the most.</h2>-->
+
+     <!-- <p class="hero-text">
+        Pehle iska answer chahiye
+      </p>-->
+
+      <div class="proposal-box">
+      <!--  <img src="photos/ring.jpg" alt="Ring" class="ring-image">-->
+
+        <h3 class="proposal-heading">Do you Love me?</h3>
+
+        <div class="button-row">
+          <button id="yesBtn" class="yes-btn">Yes 💖</button>
+          <button id="noBtn" class="no-btn">No </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+
+    yesBtn.addEventListener("click", () => {
+      window.location.href = "page2.html";
+    });
+
+    function moveNoButton() {
+      if (window.innerWidth < 768) return;
+
+      const padding = 20;
+      const maxX = window.innerWidth - noBtn.offsetWidth - padding;
+      const maxY = window.innerHeight - noBtn.offsetHeight - padding;
+
+      const randomX = Math.floor(Math.random() * (maxX - padding) + padding);
+      const randomY = Math.floor(Math.random() * (maxY - padding) + padding);
+
+      noBtn.style.position = "fixed";
+      noBtn.style.left = randomX + "px";
+      noBtn.style.top = randomY + "px";
+      noBtn.style.transition = "all 0.35s ease";
+    }
+
+    noBtn.addEventListener("mouseenter", moveNoButton);
+    noBtn.addEventListener("click", moveNoButton);
+  </script>
+
+</body>
+</html>
